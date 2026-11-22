@@ -66,7 +66,7 @@ Under review:
 Local-first voice dictation for Windows, and macOS from source. Whisper transcribes on device and a local language model cleans the text, so audio never leaves the machine. It learns your vocabulary and casing from your own corrections, supports 16 languages, and ships with more than 2,500 tests. See the [project site](https://johnsonkc201.github.io/Echo_FLOW/). Python, Whisper, Ollama.
 
 **[pixelpets](https://github.com/JOhnsonKC201/pixelpets)**\
-A pixel cat or dog that lives on your desktop, watches your cursor, and reacts when you type. 14 cat coats and a Black Lab, all original art and procedural audio. Right-click it for Quick Tools, a small launcher for everyday tasks that speaks eight languages. Windows installer, macOS beta, or [try it in the browser](https://pixelcat-jet.vercel.app) with no install. JavaScript, Electron.
+A pixel cat or dog that lives on your desktop, watches your cursor, and reacts when you type. 14 cat coats and a Black Lab, all original art and procedural audio. Snow, autumn leaves, spring petals and fireflies on summer nights drift around it as the seasons change. Right-click it for Quick Tools, a small launcher for everyday tasks that speaks eight languages. Windows installer, macOS beta, or [try it in the browser](https://pixelcat-jet.vercel.app) with no install. JavaScript, Electron.
 
 **[Vesper](https://github.com/JOhnsonKC201/vesper)**\
 A voice copilot driven by the Claude Code CLI. Speech recognition and synthesis run locally, it keeps an ambient picture of what the machine is doing, and it needs no API key. Python.
