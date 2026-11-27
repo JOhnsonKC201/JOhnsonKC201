@@ -59,6 +59,7 @@ Under review:
 | [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness/pull/4281) | Warn when `metric_list` names a metric the output type never emits |
 | [CuPy](https://github.com/cupy/cupy/pull/10443) | Compute float `remainder`, `floor_divide` and `divmod` the way NumPy does |
 | [MuJoCo](https://github.com/google-deepmind/mujoco/pull/3759) | Make bodies attached below a mocap body follow the mocap pose in MJX |
+| [LiveKit Agents](https://github.com/livekit/agents/pull/8721) | Accept four-digit years when a voice agent collects a card expiration date |
 
 ## Selected projects
 
