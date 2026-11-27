@@ -60,6 +60,7 @@ Under review:
 | [CuPy](https://github.com/cupy/cupy/pull/10443) | Compute float `remainder`, `floor_divide` and `divmod` the way NumPy does |
 | [MuJoCo](https://github.com/google-deepmind/mujoco/pull/3759) | Make bodies attached below a mocap body follow the mocap pose in MJX |
 | [LiveKit Agents](https://github.com/livekit/agents/pull/8721) | Accept four-digit years when a voice agent collects a card expiration date |
+| [Pipecat](https://github.com/pipecat-ai/pipecat/pull/6943) | Speak amounts under one cent instead of reading them as "zero dollars" |
 
 ## Selected projects
 
