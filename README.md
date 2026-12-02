@@ -35,6 +35,7 @@ Most of these are libraries I use in my research, so I fix them upstream when th
 
 | Project | Contribution |
 | --- | --- |
+| [Pipecat](https://github.com/pipecat-ai/pipecat/pull/6943) | Speak amounts under one cent instead of reading them as "zero dollars" |
 | [evalscope](https://github.com/modelscope/evalscope/pull/1955) | Keep Anthropic model evals working on anthropic SDK 2.x |
 | [transformers](https://github.com/huggingface/transformers/pull/46942) | Fix dtype cast in TimesFM 2.5 `ResidualBlock` for quantized weights |
 | [open-instruct](https://github.com/allenai/open-instruct/pull/1929) | Document which chat template the released RL Zero checkpoints used |
@@ -60,7 +61,6 @@ Under review:
 | [CuPy](https://github.com/cupy/cupy/pull/10443) | Compute float `remainder`, `floor_divide` and `divmod` the way NumPy does |
 | [MuJoCo](https://github.com/google-deepmind/mujoco/pull/3759) | Make bodies attached below a mocap body follow the mocap pose in MJX |
 | [LiveKit Agents](https://github.com/livekit/agents/pull/8721) | Accept four-digit years when a voice agent collects a card expiration date |
-| [Pipecat](https://github.com/pipecat-ai/pipecat/pull/6943) | Speak amounts under one cent instead of reading them as "zero dollars" |
 
 ## Selected projects
 
