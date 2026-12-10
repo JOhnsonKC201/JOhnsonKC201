@@ -35,6 +35,8 @@ Most of these are libraries I use in my research, so I fix them upstream when th
 
 | Project | Contribution |
 | --- | --- |
+| [NVIDIA Earth2Studio](https://github.com/NVIDIA/earth2studio/pull/1476) | Read snow depth and snow water equivalent from the right GHCN-Daily station measurements |
+| [xCDAT](https://github.com/xCDAT/xcdat/pull/859) | Fix the time bounds `KeyError` for cftime coordinates without a calendar encoding |
 | [Pipecat](https://github.com/pipecat-ai/pipecat/pull/6943) | Speak amounts under one cent instead of reading them as "zero dollars" |
 | [evalscope](https://github.com/modelscope/evalscope/pull/1955) | Keep Anthropic model evals working on anthropic SDK 2.x |
 | [transformers](https://github.com/huggingface/transformers/pull/46942) | Fix dtype cast in TimesFM 2.5 `ResidualBlock` for quantized weights |
