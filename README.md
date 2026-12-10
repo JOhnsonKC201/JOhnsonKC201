@@ -63,6 +63,7 @@ Under review:
 | [CuPy](https://github.com/cupy/cupy/pull/10443) | Compute float `remainder`, `floor_divide` and `divmod` the way NumPy does |
 | [MuJoCo](https://github.com/google-deepmind/mujoco/pull/3759) | Make bodies attached below a mocap body follow the mocap pose in MJX |
 | [LiveKit Agents](https://github.com/livekit/agents/pull/8721) | Accept four-digit years when a voice agent collects a card expiration date |
+| [NASA harmony-py](https://github.com/nasa/harmony-py/pull/170) | Keep `request_as_curl` from printing other hosts' cookies, and mask every token cookie |
 
 ## Selected projects
 
